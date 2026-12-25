@@ -1,0 +1,1 @@
+{"description":"60-second grey-cat arena runner for event booths (Cloud9 x JetBrains Category 3: Event Mini Game).","license":"MIT","name":"abus-arena-dash","private":true,"scripts":{"start":"python3 -m http.server 8000","test":"node --test tests/logic.test.mjs"},"type":"module","version":"1.0.0"}

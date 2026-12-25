@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>Abu's Arena Dash — 60-Second Booth Mini Game</title>
+<meta name="description" content="A 60-second grey-cat arena runner built for event booths: one button to learn, combo fish, shield clouds, local leaderboard, attract mode.">
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<main id="wrap">
+  <header>
+    <div>
+      <h1>Abu's Arena Dash</h1>
+      <p>60 seconds. One cat. Every fish counts.</p>
+    </div>
+    <div class="head-btns">
+      <button id="soundBtn" aria-label="Toggle sound">🔊</button>
+      <button id="fsBtn" aria-label="Fullscreen (booth mode)">⛶</button>
+    </div>
+  </header>
+
+  <section id="stage">
+    <canvas id="game" aria-label="Game area. Tap or press Space to jump, hold Down to duck."></canvas>
+    <div id="hud" aria-live="off">
+      <span id="score">0</span>
+      <span id="timer">60</span>
+      <span id="combo"></span>
+      <span id="lives">♥♥♥</span>
+    </div>
+    <div id="overlay"></div>
+  </section>
+
+  <div id="controls">
+    <button id="duckBtn">▼ DUCK<small>hold · dodge birds</small></button>
+    <button id="jumpBtn">▲ JUMP<small>tap twice = backflip</small></button>
+  </div>
+
+  <footer>
+    <strong>Booth leaderboard</strong>
+    <ol id="board"></ol>
+    <p class="hint">Space / ↑ jump · ↓ duck · P pause · gamepad A jump, ↓ duck</p>
+  </footer>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
