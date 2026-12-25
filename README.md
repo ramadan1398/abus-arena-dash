@@ -3,6 +3,8 @@
 A **60-second grey-cat arena runner** built for event booths — Category 3
 (Event Mini Game) of the Cloud9 × JetBrains: Sky's The Limit Hackathon.
 
+**▶ Play it live:** https://ramadan1398.github.io/abus-arena-dash/
+
 Booth games live or die on queue throughput: a stranger must understand it in
 3 seconds, finish in about a minute, and leave a score worth beating.
 Abu's Arena Dash is designed exactly for that loop.
